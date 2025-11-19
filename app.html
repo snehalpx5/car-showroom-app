@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car Showroom Dashboard</title>
+    <style>
+        /* ----------------- CSS Styling ----------------- */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #023e8a;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 80%;
+            max-width: 800px;
+        }
+
+        table, th, td {
+            border: 1px solid #023e8a;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #023e8a;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #d9eaf7;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🚗 Car Showroom Dashboard</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#customers">View Customers</a></li>
+            <li><a href="#cars">View Cars</a></li>
+            <li><a href="#sales">View Sales</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>Welcome!</h2>
+        <p>Use the navigation above to explore Customers, Cars, and Sales.</p>
+
+        <!-- ---------- Customers Table ---------- -->
+        <h3 id="customers">Customers</h3>
+        <table>
+            <tr>
+                <th>ID</th><th>Name</th><th>Phone</th><th>Address</th>
+            </tr>
+            <tr><td>1</td><td>Snehal</td><td>9876543210</td><td>Pune</td></tr>
+            <tr><td>2</td><td>Rahul</td><td>9998887771</td><td>Mumbai</td></tr>
+            <tr><td>3</td><td>Aditi</td><td>8885557770</td><td>Nagpur</td></tr>
+        </table>
+
+        <!-- ---------- Cars Table ---------- -->
+        <h3 id="cars">Cars</h3>
+        <table>
+            <tr>
+                <th>ID</th><th>Model</th><th>Brand</th><th>Price</th><th>Year</th>
+            </tr>
+            <tr><td>101</td><td>Swift</td><td>Maruti</td><td>600000</td><td>2022</td></tr>
+            <tr><td>102</td><td>Creta</td><td>Hyundai</td><td>1500000</td><td>2023</td></tr>
+            <tr><td>103</td><td>City</td><td>Honda</td><td>1400000</td><td>2022</td></tr>
+        </table>
+
+        <!-- ---------- Sales Table ---------- -->
+        <h3 id="sales">Sales</h3>
+        <table>
+            <tr>
+                <th>Sale ID</th><th>Customer</th><th>Car Model</th><th>Amount</th><th>Sale Date</th>
+            </tr>
+            <tr><td>501</td><td>Snehal</td><td>Swift</td><td>600000</td><td>2024-01-12</td></tr>
+            <tr><td>502</td><td>Rahul</td><td>Creta</td><td>1500000</td><td>2024-02-05</td></tr>
+            <tr><td>503</td><td>Aditi</td><td>City</td><td>1400000</td><td>2024-03-08</td></tr>
+        </table>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Car Showroom Project</p>
+    </footer>
+
+</body>
+</html>
